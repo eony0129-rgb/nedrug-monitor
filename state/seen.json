@@ -526,6 +526,6 @@
  "last_alive_mail": "2026-11-22",
  "heartbeat": "2026-11-30",
  "last_alert_at": "2026-11-20",
- "fail_streak": 0,
- "last_fail_at": "2026-12-11T00:06:12+09:00"
+ "fail_streak": 1,
+ "last_fail_at": "2026-12-11T06:06:07+09:00"
 }
