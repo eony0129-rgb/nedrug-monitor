@@ -614,6 +614,6 @@
  "last_alive_mail": "2026-12-22",
  "heartbeat": "2026-12-28",
  "last_alert_at": "2026-11-20",
- "fail_streak": 0,
- "last_fail_at": "2026-12-28T21:06:28+09:00"
+ "fail_streak": 1,
+ "last_fail_at": "2026-12-29T00:36:25+09:00"
 }
